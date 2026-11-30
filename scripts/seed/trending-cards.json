@@ -1,38 +1,48 @@
 {
   "_comment": [
-    "npm run sync-trending が 2026-11-16 09:01（JST）に自動生成。",
-    "出典: https://pokecabook.com/archives/category/deck-recipe（2ページ、現環境「30th CELEBRATION環境」200デッキ）の公式デッキコードを集計。版は公式カード検索のスタンダード絞り込みで選択。"
+    "npm run sync-trending が 2026-11-30 11:02（JST）に自動生成。",
+    "出典: https://pokecabook.com/archives/category/deck-recipe（2ページ、現環境「ハドウシーカー環境」200デッキ）の公式デッキコードを集計。版は公式カード検索のスタンダード絞り込みで選択。"
   ],
   "cards": [
     {
-      "id": "mrateiasuex-rr-m1s-049",
-      "name": "メガラティアスex",
-      "rarity": "RR",
-      "cardNumber": "049/063",
-      "expansionCode": "M1S",
-      "regulationMark": "I",
-      "deck": "ミュウex",
-      "role": "採用 5デッキ（公式カードID 47845）"
-    },
-    {
-      "id": "mirakuruinkamu-sv8-097",
-      "name": "ミラクルインカム",
-      "rarity": "-",
-      "cardNumber": "097/106",
-      "expansionCode": "SV8",
+      "id": "furumetarurabo-u-sv5m-070",
+      "name": "フルメタルラボ",
+      "rarity": "U",
+      "cardNumber": "070/071",
+      "expansionCode": "SV5M",
       "regulationMark": "H",
-      "deck": "11/12【木】ジムバトル優勝",
-      "role": "採用 3デッキ（公式カードID 46437）"
+      "deck": "11/29【日】ジムバトル優勝",
+      "role": "採用 5デッキ（公式カードID 45287）"
     },
     {
-      "id": "shixyadoakuenerugi-r-m5-081",
-      "name": "シャドー悪エネルギー",
-      "rarity": "R",
-      "cardNumber": "081/081",
-      "expansionCode": "M5",
+      "id": "gararu-m6a-080",
+      "name": "ガラル ニャース",
+      "rarity": "-",
+      "cardNumber": "080/103",
+      "expansionCode": "M6a",
       "regulationMark": "J",
-      "deck": "ゲンガーex",
-      "role": "採用 3デッキ（公式カードID 50300）"
+      "deck": "ネコにこばん",
+      "role": "採用 4デッキ（公式カードID 50692・再録弾のためマークは推定）"
+    },
+    {
+      "id": "jixyurarudon-c-sv7-072",
+      "name": "ジュラルドン",
+      "rarity": "C",
+      "cardNumber": "072/102",
+      "expansionCode": "SV7",
+      "regulationMark": "H",
+      "deck": "11/28【土】ジムバトル優勝",
+      "role": "採用 4デッキ（公式カードID 46011）"
+    },
+    {
+      "id": "mariinoorongeex-sar-m2a-243",
+      "name": "マリィのオーロンゲex",
+      "rarity": "SAR",
+      "cardNumber": "243/193",
+      "expansionCode": "M2a",
+      "regulationMark": "I",
+      "deck": "11/29【日】ジムバトル優勝",
+      "role": "採用 3デッキ（公式カードID 50003・再録弾のためマークは推定）"
     }
   ]
 }

@@ -4,14 +4,34 @@
   ],
   "cards": [
     {
-      "id": "rioru-mc-379",
-      "name": "リオル",
-      "rarity": "-",
-      "cardNumber": "379/742",
-      "expansionCode": "MC",
+      "id": "potchixyama-c-m2-027",
+      "name": "ポッチャマ",
+      "rarity": "C",
+      "cardNumber": "027/080",
+      "expansionCode": "M2",
       "regulationMark": "I",
-      "deck": "mega-lucario-ex-deck-1017-dunsparce",
-      "role": "ポケモン（公式カードID 49095・再録弾のためマークは推定）"
+      "deck": "mega-excadrill-ex-deck-1205-empoleon-ex",
+      "role": "ポケモン（公式カードID 48367）"
+    },
+    {
+      "id": "enperutoex-rr-m2-058",
+      "name": "エンペルトex",
+      "rarity": "RR",
+      "cardNumber": "058/080",
+      "expansionCode": "M2",
+      "regulationMark": "I",
+      "deck": "mega-excadrill-ex-deck-1205-empoleon-ex",
+      "role": "ポケモン（公式カードID 48398）"
+    },
+    {
+      "id": "meamudoex-rr-m3-054",
+      "name": "メガエアームドex",
+      "rarity": "RR",
+      "cardNumber": "054/080",
+      "expansionCode": "M3",
+      "regulationMark": "J",
+      "deck": "mega-excadrill-ex-deck-1205-empoleon-ex",
+      "role": "ポケモン（公式カードID 49687）"
     }
   ]
 }

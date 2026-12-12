@@ -1,0 +1,65 @@
+---
+// このページは scripts/auto-deck-updater.js が 2026-12-12 に自動生成しました（出典: 公式デッキコード）。
+// 立ち回り（序盤・中盤・終盤）は自動生成済み（deck-columns.json の gamePlan）。公開前に「代替カード・カスタマイズ案」を追記してください（TODO の箇所）。
+import DeckColumn from '../../layouts/DeckColumn.astro';
+import CardLink from '../../components/CardLink.astro';
+import KeyCardEffect from '../../components/KeyCardEffect.astro';
+---
+
+<DeckColumn slug="mrukariozettoiekkusu-deck-1212">
+  <p>
+    12/12 シティリーグ優勝の<strong>メガルカリオZexデッキ</strong>を、公式のデッキコードから60枚そのまま紹介します。採用カードの効果と、同じ効果で最もレアリティの低い版の最安値をまとめました。記事の下に、採用カード全種の最安値つきレシピ表を掲載しています。
+  </p>
+
+  <h2>デッキの構成</h2>
+  <p>ポケモン 19枚・グッズ 10枚・ポケモンのどうぐ 1枚・サポート 12枚・スタジアム 3枚・エネルギー 15枚（合計60枚）。</p>
+
+  <h2>主力カードの効果</h2>
+  <p>効果は公式のカードテキストから引用しています。カード名をタップすると、そのカードの最安値・買取相場ページへ移動します。</p>
+  <KeyCardEffect id="genosekutoex-rr-sv11b-069" qty={3}>
+    <ul>
+        <li><strong>特性「メタルシグナル」</strong>：自分の番に1回使える。自分の山札から鋼タイプの進化ポケモンを2枚まで選び、相手に見せて、手札に加える。そして山札を切る。</li>
+        <li><strong>ワザ「プロテクトチャージ」</strong>（鋼鋼無・150）：次の相手の番、このポケモンが受けるワザのダメージは「-30」される。</li>
+    </ul>
+  </KeyCardEffect>
+
+  <KeyCardEffect id="meamudoex-rr-m3-054" qty={1}>
+    <ul>
+        <li><strong>ワザ「ソニックリッパー」</strong>（鋼鋼無）：このポケモンについているエネルギーをすべて山札にもどして切り、相手のポケモン1匹に、220ダメージ。［ベンチは弱点・抵抗力を計算しない。］</li>
+    </ul>
+  </KeyCardEffect>
+
+  <KeyCardEffect id="metangu-c-sv5m-047" qty={4}>
+    <ul>
+        <li><strong>特性「メタルメーカー」</strong>：自分の番に1回使える。自分の山札を上から4枚見て、その中から「基本鋼エネルギー」を好きなだけ選び、自分のポケモンに好きなようにつける。残りのカードはすべてウラにして切り、山札の下にもどす。</li>
+        <li><strong>ワザ「ビーム」</strong>（鋼無無・60）</li>
+    </ul>
+  </KeyCardEffect>
+
+  <KeyCardEffect id="danbaru-c-sv5m-046" qty={4}>
+    <ul>
+        <li><strong>ワザ「ツメをたてる」</strong>（鋼・10）</li>
+        <li><strong>ワザ「アイアンタックル」</strong>（鋼無無・50）：このポケモンにも10ダメージ。</li>
+    </ul>
+  </KeyCardEffect>
+
+  <KeyCardEffect id="mitsurunoomoiyari-u-m1s-060" qty={3}>
+    <ul>
+        <li><strong>サポート</strong>：自分の「メガシンカex」1匹のHPを、すべて回復する。その後、回復したポケモンについているエネルギーを、すべて手札にもどす。</li>
+    </ul>
+  </KeyCardEffect>
+
+  <KeyCardEffect id="miareshitei-u-m3-077" qty={2}>
+    <ul>
+        <li><strong>スタジアム</strong>：おたがいのプレイヤーは、自分の番ごとに1回、自分の山札からたねポケモンを1枚選び、ベンチに出してよい。そして山札を切る。この効果を使ったなら、自分の番は終わる。</li>
+    </ul>
+  </KeyCardEffect>
+
+  <Fragment slot="custom">
+    <h3>予算を抑えるなら：同じ効果の安い版を選ぶ</h3>
+    <p>
+      レシピ表のカードは、すべて<strong>効果が同じ版の中で最もレアリティの低い版</strong>にリンクしています。SAR などの高レアリティ版と効果は同じなので、対戦用にはこの版で十分です。価格の高いカードは、楽天市場・Yahoo!ショッピングの両方の価格を確認してから購入しましょう。
+    </p>
+    {/* TODO: 代替カード・カスタマイズ案を追記する */}
+  </Fragment>
+</DeckColumn>

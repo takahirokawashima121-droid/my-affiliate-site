@@ -4,14 +4,14 @@
   ],
   "cards": [
     {
-      "id": "rioru-mc-379",
-      "name": "リオル",
-      "rarity": "-",
-      "cardNumber": "379/742",
-      "expansionCode": "MC",
+      "id": "shironanogaburiasuex-rr-sv9a-044",
+      "name": "シロナのガブリアスex",
+      "rarity": "RR",
+      "cardNumber": "044/063",
+      "expansionCode": "SV9a",
       "regulationMark": "I",
-      "deck": "mega-lucario-ex-deck-1017-dunsparce",
-      "role": "ポケモン（公式カードID 49095・再録弾のためマークは推定）"
+      "deck": "cynthias-garchomp-ex-deck-1212",
+      "role": "ポケモン（公式カードID 47339）"
     }
   ]
 }

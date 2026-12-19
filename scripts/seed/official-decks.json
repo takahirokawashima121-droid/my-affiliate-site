@@ -4,14 +4,54 @@
   ],
   "cards": [
     {
-      "id": "rioru-mc-379",
-      "name": "リオル",
-      "rarity": "-",
-      "cardNumber": "379/742",
-      "expansionCode": "MC",
+      "id": "tamagetake-c-sv11b-010",
+      "name": "タマゲタケ",
+      "rarity": "C",
+      "cardNumber": "010/086",
+      "expansionCode": "SV11B",
       "regulationMark": "I",
-      "deck": "mega-lucario-ex-deck-1017-dunsparce",
-      "role": "ポケモン（公式カードID 49095・再録弾のためマークは推定）"
+      "deck": "amoonguss-deck-1218",
+      "role": "ポケモン（公式カードID 47546）"
+    },
+    {
+      "id": "morobareru-u-sv11b-011",
+      "name": "モロバレル",
+      "rarity": "U",
+      "cardNumber": "011/086",
+      "expansionCode": "SV11B",
+      "regulationMark": "I",
+      "deck": "amoonguss-deck-1218",
+      "role": "ポケモン（公式カードID 47547）"
+    },
+    {
+      "id": "homikanoensou-u-m4-077",
+      "name": "ホミカの演奏",
+      "rarity": "U",
+      "cardNumber": "077/083",
+      "expansionCode": "M4",
+      "regulationMark": "J",
+      "deck": "amoonguss-deck-1218",
+      "role": "サポート（公式カードID 50161）"
+    },
+    {
+      "id": "maika-c-m6-047",
+      "name": "マーイーカ",
+      "rarity": "C",
+      "cardNumber": "047/076",
+      "expansionCode": "M6",
+      "regulationMark": "J",
+      "deck": "mega-malamar-ex-deck-1217",
+      "role": "ポケモン（公式カードID 50385）"
+    },
+    {
+      "id": "mkaramaneroiekkusu-rr-m6-048",
+      "name": "メガカラマネロex",
+      "rarity": "RR",
+      "cardNumber": "048/076",
+      "expansionCode": "M6",
+      "regulationMark": "J",
+      "deck": "mega-malamar-ex-deck-1217",
+      "role": "ポケモン（公式カードID 50386）"
     }
   ]
 }

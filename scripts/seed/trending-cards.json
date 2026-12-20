@@ -1,38 +1,48 @@
 {
   "_comment": [
-    "npm run sync-trending が 2026-12-14 18:04（JST）に自動生成。",
+    "npm run sync-trending が 2026-12-21 08:43（JST）に自動生成。",
     "出典: https://pokecabook.com/archives/category/deck-recipe（2ページ、現環境「ハドウシーカー環境」200デッキ）の公式デッキコードを集計。版は公式カード検索のスタンダード絞り込みで選択。"
   ],
   "cards": [
     {
-      "id": "chiramii-c-m4-070",
-      "name": "チラーミィ",
-      "rarity": "C",
-      "cardNumber": "070/083",
-      "expansionCode": "M4",
+      "id": "aroranixyasu-m6a-075",
+      "name": "アローラ ニャース",
+      "rarity": "-",
+      "cardNumber": "075/103",
+      "expansionCode": "M6a",
       "regulationMark": "J",
-      "deck": "メガルカリオZex",
-      "role": "採用 5デッキ（公式カードID 50154）"
+      "deck": "ネコにこばん",
+      "role": "採用 5デッキ（公式カードID 50687・再録弾のためマークは推定）"
     },
     {
-      "id": "chirachinoex-rr-m4-071",
-      "name": "チラチーノex",
-      "rarity": "RR",
-      "cardNumber": "071/083",
-      "expansionCode": "M4",
-      "regulationMark": "J",
-      "deck": "メガルカリオZex",
-      "role": "採用 5デッキ（公式カードID 50155）"
-    },
-    {
-      "id": "kouminkan-u-sv5a-065",
-      "name": "公民館",
-      "rarity": "U",
-      "cardNumber": "065/066",
-      "expansionCode": "SV5a",
+      "id": "kibounoamixyuretto-sv8-098",
+      "name": "希望のアミュレット",
+      "rarity": "-",
+      "cardNumber": "098/106",
+      "expansionCode": "SV8",
       "regulationMark": "H",
-      "deck": "メガルカリオZex",
-      "role": "採用 3デッキ（公式カードID 45638）"
+      "deck": "ネコにこばん",
+      "role": "採用 3デッキ（公式カードID 46438）"
+    },
+    {
+      "id": "hibikinohinoarashi-c-sv9a-015",
+      "name": "ヒビキのヒノアラシ",
+      "rarity": "C",
+      "cardNumber": "015/063",
+      "expansionCode": "SV9a",
+      "regulationMark": "I",
+      "deck": "12/19【土】ジムバトル優勝",
+      "role": "採用 3デッキ（公式カードID 47310）"
+    },
+    {
+      "id": "hibikinomagumarashi-c-sv9a-016",
+      "name": "ヒビキのマグマラシ",
+      "rarity": "C",
+      "cardNumber": "016/063",
+      "expansionCode": "SV9a",
+      "regulationMark": "I",
+      "deck": "12/19【土】ジムバトル優勝",
+      "role": "採用 3デッキ（公式カードID 47311）"
     }
   ]
 }

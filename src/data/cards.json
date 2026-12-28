@@ -11398,5 +11398,24 @@
     "yahooUpdatedAt": "2026-12-21T08:43:55+09:00",
     "buybackPrice": 20,
     "updatedAt": "2026-12-21T08:43:55+09:00"
+  },
+  {
+    "id": "asanan-m2a-084",
+    "name": "アサナン",
+    "rarity": "-",
+    "cardNumber": "084/193",
+    "expansionCode": "M2a",
+    "regulationMark": "I",
+    "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/bamp/cabinet/trc5/trc161473.jpg?_ex=300x300",
+    "salePrice": 19,
+    "saleInStock": true,
+    "saleShop": "楽天市場",
+    "saleUrl": "https://af.moshimo.com/af/c/click?a_id=5821460&p_id=54&pc_id=54&pl_id=616&url=https%3A%2F%2Fitem.rakuten.co.jp%2Fbamp%2Ft_01kbhfh9w4qkemcqgs04579zyp_1%2F",
+    "saleImpressionUrl": "https://i.moshimo.com/af/i/impression?a_id=5821460&p_id=54&pc_id=54&pl_id=616",
+    "yahooPrice": 19,
+    "yahooUrl": "https://af.moshimo.com/af/c/click?a_id=5821461&p_id=1225&pc_id=1925&pl_id=18502&url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fotakarajima%2Ftrc-01kp4wf341vd0xc92rz8c0b81h.html",
+    "yahooUpdatedAt": "2026-12-28T09:03:14+09:00",
+    "buybackPrice": 10,
+    "updatedAt": "2026-12-28T09:03:14+09:00"
   }
 ]
